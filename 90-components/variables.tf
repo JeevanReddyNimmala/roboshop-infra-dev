@@ -14,7 +14,7 @@ variable "domain_name" {
   default = "jsrgroup.online"
 }
 
-variable "components" {
+variable "component" {
   default = {
     frontend = {
       rule_priority = 10
