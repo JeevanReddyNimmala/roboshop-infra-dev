@@ -1,5 +1,5 @@
 module "component" {
-    for_each    = var.components
+    for_each    = var.component
     source      = "../../terraform-roboshop-component"
      project     = var.environment
     environment = var.environment
