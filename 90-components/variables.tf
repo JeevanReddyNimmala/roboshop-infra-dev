@@ -16,11 +16,15 @@ variable "domain_name" {
 
 variable "components" {
   default = {
+    frontend = {
+      rule_priority = 10
+      app_version = "v4"
+    }
     user = {
       rule_priority = 20
       app_version = "v4"
     }
-    user = {
+    cart = {
       rule_priority = 30
       app_version = "v4"
     }
