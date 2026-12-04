@@ -20,7 +20,7 @@ variable "sg_names" {
     "mongodb","redis","mysql","rabittmq",
     "catalogue","user","shipping","payment","cart",
     "backend_alb",
-    "fronend",
+    "frontend",
     "frontend_alb",
     "bastion","vpn"
   ]
