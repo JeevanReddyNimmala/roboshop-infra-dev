@@ -14,7 +14,7 @@ variable "domain_name" {
   default = "jsrgroup.online"
 }
 
-variable "component" {
+variable "components" {
   default = {
     frontend = {
       rule_priority = 10
@@ -26,6 +26,18 @@ variable "component" {
     }
     cart = {
       rule_priority = 30
+      app_version = "v4"
+    }
+      shipping = {
+      rule_priority = 40
+      app_version = "v4"
+    }
+      payment = {
+      rule_priority = 50
+      app_version = "v4"
+    }
+      catalogue = {
+      rule_priority = 10
       app_version = "v4"
     }
   }
